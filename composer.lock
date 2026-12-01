@@ -2841,16 +2841,16 @@
         },
         {
             "name": "league/csv",
-            "version": "9.30.0",
+            "version": "9.30.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/csv.git",
-                "reference": "710d3c7db4a50691951b0465a10c552e08a56c07"
+                "reference": "1f06e189bb56e5b5ab86b52b5d484ade97b64797"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/csv/zipball/710d3c7db4a50691951b0465a10c552e08a56c07",
-                "reference": "710d3c7db4a50691951b0465a10c552e08a56c07",
+                "url": "https://api.github.com/repos/thephpleague/csv/zipball/1f06e189bb56e5b5ab86b52b5d484ade97b64797",
+                "reference": "1f06e189bb56e5b5ab86b52b5d484ade97b64797",
                 "shasum": ""
             },
             "require": {
@@ -2932,7 +2932,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-26T06:50:41+00:00"
+            "time": "2026-11-30T21:07:12+00:00"
         },
         {
             "name": "league/flysystem",
@@ -6326,16 +6326,16 @@
         },
         {
             "name": "statamic/cms",
-            "version": "v6.44.0",
+            "version": "v6.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/statamic/cms.git",
-                "reference": "dad88809575288c18cba8f18b2925c7130e45571"
+                "reference": "5f31d7ee9224e89598507f176c0503899d14e793"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/statamic/cms/zipball/dad88809575288c18cba8f18b2925c7130e45571",
-                "reference": "dad88809575288c18cba8f18b2925c7130e45571",
+                "url": "https://api.github.com/repos/statamic/cms/zipball/5f31d7ee9224e89598507f176c0503899d14e793",
+                "reference": "5f31d7ee9224e89598507f176c0503899d14e793",
                 "shasum": ""
             },
             "require": {
@@ -6435,7 +6435,7 @@
             ],
             "support": {
                 "issues": "https://github.com/statamic/cms/issues",
-                "source": "https://github.com/statamic/cms/tree/v6.44.0"
+                "source": "https://github.com/statamic/cms/tree/v6.44.1"
             },
             "funding": [
                 {
@@ -6443,7 +6443,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-24T18:57:35+00:00"
+            "time": "2026-11-27T20:43:55+00:00"
         },
         {
             "name": "statamic/stringy",
@@ -10614,16 +10614,16 @@
         },
         {
             "name": "webonyx/graphql-php",
-            "version": "v15.39.1",
+            "version": "v15.43.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webonyx/graphql-php.git",
-                "reference": "1c62b9457108ae87fa8f6c7d6236577f837137b6"
+                "reference": "46c339b13a6e4e3c3699c88c5e356bd9267ac79f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/1c62b9457108ae87fa8f6c7d6236577f837137b6",
-                "reference": "1c62b9457108ae87fa8f6c7d6236577f837137b6",
+                "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/46c339b13a6e4e3c3699c88c5e356bd9267ac79f",
+                "reference": "46c339b13a6e4e3c3699c88c5e356bd9267ac79f",
                 "shasum": ""
             },
             "require": {
@@ -10639,13 +10639,13 @@
                 "nyholm/psr7": "^1.5",
                 "phpstan/extension-installer": "^1.1",
                 "phpstan/phpstan": "2.3.7",
-                "phpstan/phpstan-phpunit": "2.1.2",
-                "phpstan/phpstan-strict-rules": "2.1.1",
+                "phpstan/phpstan-phpunit": "2.1.5",
+                "phpstan/phpstan-strict-rules": "2.1.2",
                 "phpunit/phpunit": "^9.5 || ^10.5.21 || ^11",
                 "psr/http-message": "^1 || ^2",
                 "react/http": "^1.6",
                 "react/promise": "^2.0 || ^3.0",
-                "rector/rector": "^2.0",
+                "rector/rector": "^2.9",
                 "symfony/polyfill-php80": "^1.23",
                 "symfony/polyfill-php81": "^1.23",
                 "symfony/var-exporter": "^5 || ^6 || ^7 || ^8",
@@ -10676,7 +10676,7 @@
             ],
             "support": {
                 "issues": "https://github.com/webonyx/graphql-php/issues",
-                "source": "https://github.com/webonyx/graphql-php/tree/v15.39.1"
+                "source": "https://github.com/webonyx/graphql-php/tree/v15.43.0"
             },
             "funding": [
                 {
@@ -10688,7 +10688,7 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-11-30T11:53:16+00:00"
+            "time": "2026-11-30T16:07:47+00:00"
         },
         {
             "name": "wilderborn/partyline",
