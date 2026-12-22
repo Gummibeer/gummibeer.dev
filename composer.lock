@@ -5724,16 +5724,16 @@
         },
         {
             "name": "spatie/laravel-feed",
-            "version": "4.5.0",
+            "version": "4.5.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/laravel-feed.git",
-                "reference": "939427c5b242f0c67a691df15adcb2bbfd4592a3"
+                "reference": "a6b83ccc291685300b8e0e3a377e7623ca974efc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/laravel-feed/zipball/939427c5b242f0c67a691df15adcb2bbfd4592a3",
-                "reference": "939427c5b242f0c67a691df15adcb2bbfd4592a3",
+                "url": "https://api.github.com/repos/spatie/laravel-feed/zipball/a6b83ccc291685300b8e0e3a377e7623ca974efc",
+                "reference": "a6b83ccc291685300b8e0e3a377e7623ca974efc",
                 "shasum": ""
             },
             "require": {
@@ -5800,7 +5800,7 @@
                 "spatie"
             ],
             "support": {
-                "source": "https://github.com/spatie/laravel-feed/tree/4.5.0"
+                "source": "https://github.com/spatie/laravel-feed/tree/4.5.3"
             },
             "funding": [
                 {
@@ -5812,7 +5812,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-02-21T15:58:09+00:00"
+            "time": "2026-12-17T09:45:23+00:00"
         },
         {
             "name": "spatie/laravel-package-tools",
