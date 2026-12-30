@@ -5344,16 +5344,16 @@
         },
         {
             "name": "spatie/browsershot",
-            "version": "5.5.5",
+            "version": "5.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/browsershot.git",
-                "reference": "9d441d56da6a0953b6a2bad219af9f2d6eabfbec"
+                "reference": "41f338c4c62de601007ac47cd0d2274e139fee7f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/browsershot/zipball/9d441d56da6a0953b6a2bad219af9f2d6eabfbec",
-                "reference": "9d441d56da6a0953b6a2bad219af9f2d6eabfbec",
+                "url": "https://api.github.com/repos/spatie/browsershot/zipball/41f338c4c62de601007ac47cd0d2274e139fee7f",
+                "reference": "41f338c4c62de601007ac47cd0d2274e139fee7f",
                 "shasum": ""
             },
             "require": {
@@ -5400,7 +5400,7 @@
                 "webpage"
             ],
             "support": {
-                "source": "https://github.com/spatie/browsershot/tree/5.5.5"
+                "source": "https://github.com/spatie/browsershot/tree/5.6.0"
             },
             "funding": [
                 {
@@ -5408,7 +5408,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-15T11:11:42+00:00"
+            "time": "2026-12-26T11:19:22+00:00"
         },
         {
             "name": "spatie/crawler",
